@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>小隊長 割り振り訓練</title>
+<meta name="robots" content="noindex"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="割り振り">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAPT0lEQVR4Xu2deVzURhvHswc3siogqIAHgngAIgUE5KYiCAqieKDihSjW2qr1qr7Wer2tiop3reJZVAQ5VBS83noAKlUQUaAq2las2lpekHN3eT92fbchyS6ZdbNk5fn+R5hMZp78+GXyzEzg5A7VxwCACi6EBZAFiAMAcQDogHMA4BwAOuAcADgHgA44BwDOAaADzgGAcwDogHMA4BwAOuAcADgHgA44BwDOAaADzgGAcwDogHMA4BwAOuAcADgHgA44BwDOAaADzgGAcwDogHMA4BwAOuAcADgHgA44BwDOAaADzgGAcwDogHMA4BwAOuAcADgHgA44BwDOAaADzgGAcwDogHMA4BwAOuAcADgHgA4f/RRkXDKrkM8BaJAX2I5GKcXhMPrPeEAWKoA5iTA45gBlqAbm4syUOJhrMUCGoWgzIg6G2grIgYmYK18cTLQSoIPSI6+KtxW1gDCsU3qg1RElO4eaxpQ84GfuFYBRlBt/JYtDHZGlAzXVhxJp6+KQr4A2ro82LQ46955OmQ+VNi0OQD4gDkAmIA4AxAGg06adg05WgE6ZD5U2LQ4Ma+Het2VlYFibF4ccfbRxZYA43kHWASgDw2DiTbY+gLY+5gDkAOIAIM8BoAPOAYBzAOiAcwDgHAA64BwAOAeADjgHAM7BMqqqq8ViMcsaRUS9NzWdOJmSffECoU/mZmbLFi1prbgLRaIrV68kp6WadOq0fPFSWc3416qVFy5d9PLw9PXy9vLw7NihQ2s1WA7qLY4HpSWnz2YSutevT1+mA/24vNzczIzPbxa9gsLC5LTU9NMZr/744+2UJo83cVxk927dyI0RikRZF85XVlaeTE87mZ7G5XLt+tuGBA2LmTad6ZYjod7iYA7L/n3q6+vl1N+je/dli5YE+H8sLbN2wzfXcnKkPwpFom/iNuzcspVcyfXcnMrKSulxsVh8p7DAc/Bg5rqjGDAgVZDH5eXTZsVETIy8d79YUsW8OXMJdZ3KPPOgpIR8gYzTpwgH9fX0ZkydpmBTGAPE8V5cz80JDB0ueY64ODk7OTriq2tqajqWnES4wJuamnSSOKZMimovaP9eTWEAEMf70r1bNyNDQ0ktkWPGEapLzUgXikT4g8mpJ9/U1OCP6OnqstA2YJmgEvB0/2esEBwY1K5ds4+4/VVZWXz/Pv4yaacyCFedPHFSh/bwtqK2cLlcfX19DMOqqqqamprw/bhdWGBm1VNWzxobG4PChsvv9/bdu7bv3iUtc+JI4iBnF/mnqAZ4rNDCqlev4vw7t65e53A4+BP4fL67iyutKtQQEAcCRfeKCWlNJ8ePJI7yQcJecTCRXa6qqjp89IfH5eWK3cvCokLCid4enopVpRawNwk2bVZMSWlpb2vr3tbWNta9e1tZW/bsqampqUBYxWLx1Zzrx08kZWZn1dfXhwaHbNu0RYF6CouKCGf5enmT8/cfDOwVR1HxvYrnz5/++os0+nwer2/fvmdS0uhHv+L580OJR06cTHlWUSE9K/3M6U9jP7G2sqJfj4S7zcXR2dS0j41Nyc9l3p5e+KqEwsacvDxR8zdYMh5u7rzmCXgJ7El4sFQcr/96XfH8OSGgQpGovYEA6Y6+fPkyfsd2wilisXhj/ObdW4nH5VNVXf3w8SN8GT9vXwzDQoNDQoNDpMd/fvRw7hfzW1QGhmH/WvJlHxubFq7aqrB0zFFU/C4nTcDZyQkpXHa2tm6DKN4mzpw7K0170+R2wR3CMGiInz/+3KampoSDB4aOCCkoJA5N9PX0tsVtJlzodsEd6ZGqqqqb+fk0W6IyWCuOe5QhcPkITRwYhs2eEUOuqqmpKS4ebdiRf/snfD36enqD3dykR0p/LhsbNWH5qpV1dXWEy7XT1z+ScCA0ZDhhXv52YYGkZENDw+SY6MgpUTdu3VLZjacDS8WRm5dHbj2fz3ewH0CnV3i8PDwp3TvrwnnCY0I+N27exBfw9/GVjI7v3S+OmTPbL2gofkoWj7mZeW/r3hiG2fbrjz8ucQ6hUDhr7py8mzdqamuioqeSXacVYaM4GhvfDujIQbG3tdPW1lYgWLHR1OaxZ98+mrU1NTXd+f8fuoTfKp49KCmZPGN6wPDg02czCWlTPMUP7k+Jia6vr7ft30wcpWVlf75+PT125rnz2ZLyVdXV46dG3X/wgGarmIaN4rj1U35NbbOpKQleHh6KhSNkWLCpiSn53BOpKX++fk2nTg6HM2ZUBL7kzfz8zOxzpWVldE7Pycudv2SRXX9bfGGxWDwiIvz8pYv4g5WVlWOjJiiciVEubBTH5Ss/UnbS38dPsc7zebxxo5vdWgl1dXWHEo/QrHPhvHlmXbviC+/dv39X/LZ2pAypsbExeQFYakY6eW0HpQi8PDw7m1JIWfWwURw/Xr1KDoSxsbFtv34KB2js6Agul6Kz+w8dbGhooFOtro5uzNRmy/j+qvzr3oP7W+M24ydcwkPDLmdm7dhMsQBs1/d7CFMzBPh8/qrlK+I3xCn29FQ6rBNH+ZMnRVSvKv7ePvIjK5+uXbp4UaW6X756dSrzDM2whoeGEW5b4vFj/j6+s6bPwDDM2srqSMKBLes3Pnz8KOaTWHKdNbU1coYmpiamSYcTp0yKotkYFcA6cSQmHaOMoJ/P24zT+xAZMYby9KSUZJrVGhgYODo44AsX3C18U1OzcN78rRs3ZWec8XBz375718ixEb/89ivNOiX4eHlnZZwmLCRrddglDqFIlJSSQg6KlpaWB25NjWL4+/kbGxuTz72Wm0POxspigJ09/lcikajwbiGfzw8bPqK0rCxiYuS6Dd8Sln61yJIFCw/u2cvC3QnsEsfFy5devHxBjmZQwFA9Xd0WoywfPo8XFkKx7kYsFiennqRZuWknE0LJ3549e/nq1cJlSwNGBOfeoHgDbxF3V9f3eWIyB7vEkXj8GGVXKd81FCAoIPA9nywamhqEGg4l/uDh7/PDsaPkNQb9+/aj3JpAYP/hQwr0RQWwSBwlpaUXLl8i99nC3MLVZZBSYuHo4GBC+tPHMOzh40c0U5MvXrwktCT/9k/Vb96Qmzd6ZHjqsSR9Pb0WXSH99Cma6RYVwyJxrN8cR7nAZ9zoiBbjSxMOhxM4ZAhl4Ys/XpZfiSRJmphE7W14NDQ01nz19aZv1l/LzZkWO1POG4qEhoaGPQl7aXZBlbBFHFeuXzubnUXuOY/HiwgPV2JEggKGUtZ29do1OVcpKS01t7YMDg8jD10Juy+traxOHj0eFTkh++KF6bEzaSZRvt+fQDnYal1YIY7a2tpFX1LvOQ4JGkb5IFAYFydnyveC/Du3CdtJ8MhagaahoXEk4UCP7t0x7G2ZBZ99npV+eoCd/Z6EfdGxMxsbG2m2s7a2Ni4+nmZhlcEKcWhra69a8RV5Op7L5X4+51PlxoLH47m7/jPVLkUoFObduCHrWt0tulFuLXF1djEyNNz87Qa3Qa7Zp858NntObV1d9OxZK9euRn2hTUw6RlgV0OqwQhwcDsfP2yc58djRA4fxiYTRYSMte8jcEqIwboMohre6OrqV//1nczMBDpdDzlB17NBh3derMQxzdBh4/NARyx49794rCgwNycw612LbBg5olkzDsLcpk08XzJPjXqqHFeKQMtjNLeNESvyGOCNDw/aC9ksXLmYiIs6OzVYM9bXps3blqvzruWHDR8i5nIW5Bf63fW36HPo+oZvFu4NV1dUrVq8KDg8rf/KEUIm2tjZ5WicoYKi9nR2h5JOnT5etXMFElxWDdWtIORzOyBGhPl5eJaWlhh07KtYr+fSytNTS0uJyucODhk0YN57mAiIPd/ea2hodbR0Tk06DnJwd7AdI36HSTmWsXLuGckRpbGS0ZUPc+MmTCE3i83mL538xLmoi4XhSSrKpicmieQuY6DgqrBOHhA7tOzC3JZDH422L2zzY1Y2wr1U+ft4+ft4++DJisTgz69z273YV3r1Lea6VZa+De/f98fcefAJvJwTc3N1dXcnrx7bu3NG1S5cJY8ej3kulw67HCiotphBkETgkAEkZZJJSkj2H+MXMmS1LGX7ePmnHT5h3Nbtd8G6tKB7JWGrx/C/INfe2tv7YV8GVK8pFvcVBObmvmsUQnYyN8Xth8Ghqaq5ctvzAnr0GBgaNjY37Dx0k3zOb3m83JTjYD5g0PhL/224WFkcPHFbu27vCsPSxguf3F7+HjBrJ5/G1dbS1tbU1+BpcLkckEj/95ankqykEBAIDhcNBHy8Pz++27ZgeO1MoFOLPsjAz37NjpyQzJhKJ1m34lryMuUvnztJcy/LFS6/l5EjKCASCI/sOGBsZ0W8Go6iBOEw6mXh5eMqakyNjbKii4Pr7+K5ZsXLR8i8lbdDR0ZkVPaOgsHD46HDDjh11tHWePa+ora0ltxD/WqSjo7Nn+84RY0ZVV1dv27iJ8gNzrYV6PFaiJ0+lHyDKXUwMETl2nGS7W2hwyH/OnZ83Z+6EcePr6+ufVVQ8fPyIUhkYho1tvlbZ2spq387ds6bP8PHyZqidiqEGziFZgTfI2YXOagmBQODrrdIQ/3v12imTohwdBkpugI+Xt7GR0ctXr2Tdj6jICZJ0Ox5Xl0HKmnlWIurhHBiGjZSboZLA4/HWr1mn4k8o6evpSZUh+fyonEVrdra2K5YuU+L9YxS1EUdgQADl8nEp9nZ2acdPyJp0VSXdmudSpbg4OScmHFTsKxKtgno8ViRpsX59+hYV3+NwOFwut51+O4HAwNjIqJdlLxtraz9vX/YM5czNzfD3UkNDw9Fh4JjwUeGhYfL1zTY4uUOV+dWiD+Z/9aakpeI/o2BgYID/WHGL1NfX19XV1dbVampqtRcIVKmJvMBmnzN8H9TGOVTMyBGh73NFrb8RCNC+JsI21GbMAageJYtDiZ4GKIBy469kcQAfEsoXh3LFC9BH6ZFXvjgwTPmtBFpE6cpg8MP4TLQVkAVD0WbEOSQw1GKAAHNxVnISjJIPJjPGNpiThQRViANQUxh8rADqDogDkAmIAwBxAOiAcwDgHAA64BwAOAeADjgHAM4BoAPOAYBzAOiAcwDgHAA64BwAOAeADjgHAM4BoAPOAYBzAOiAcwDgHAA64BwAOAeADjgHAM4BoAPOAYBzAOiAcwDgHAA64BwAOAeADjgHAM4BoAPOAYBzAOiAcwDgHAA64BwAOAeADjgHAM4BoAPOAYBzAOiAcwDgHAA6/wO1+6aYcc4BwgAAAABJRU5ErkJggg=="><link rel="icon" href="data:image/png;base64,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">
+<style>
+:root{--bg:#eef0ee;--card:#fff;--ink:#1b2421;--sub:#57625d;--line:#cdd4d0;--or:#c8480c;--on:#fff;--gr:#1d6b4a;--grb:#e2f0e8;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#141917;--card:#1f2623;--ink:#edf1ee;--sub:#a3afa9;--line:#3a4540;--or:#ff8a4c;--on:#1b100a;--gr:#7fd3aa;--grb:#1d3a2d;color-scheme:dark}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,"Hiragino Sans","Noto Sans CJK JP","Noto Sans JP",sans-serif;-webkit-text-size-adjust:100%}
+#a{max-width:620px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px calc(110px + env(safe-area-inset-bottom))}
+h1{font-size:27px;line-height:1.3;margin:10px 0 4px}h2{font-size:23px;line-height:1.35;margin:2px 0 10px}h3{font-size:16px;margin:26px 0 8px}
+p{margin:0 0 10px}.s{color:var(--sub);font-size:15px}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.b{display:block;width:100%;min-height:56px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:12px 16px;text-align:left;margin:10px 0;font-weight:600}
+.b small{display:block;font-weight:400;color:var(--sub);font-size:14px}
+.p{background:var(--or);color:var(--on);border-color:var(--or);text-align:center}
+.b:disabled{opacity:.45}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.bar div{max-width:588px;margin:auto;display:flex;gap:10px}.bar .b{margin:0;text-align:center}.bar .n{flex:0 0 34%}
+.top{display:flex;justify-content:space-between;align-items:center;color:var(--sub);font-size:15px;min-height:44px}
+.top button{background:none;border:0;padding:10px 0;color:var(--sub)}
+.clk{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--or);line-height:1.2}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+.tg{border:1.5px solid var(--ink);border-radius:5px;padding:1px 9px;font-size:15px;font-weight:600;background:var(--card);white-space:nowrap}
+.tg.off{border-color:var(--line);color:var(--sub);text-decoration:line-through;font-weight:400}
+.tm{font-size:72px;line-height:1;font-weight:700;text-align:center;font-variant-numeric:tabular-nums;margin:26px 0 8px}
+.c{text-align:center}
+.o{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;margin:8px 0}
+.o .r{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-weight:700}
+.o .w{color:var(--or);white-space:nowrap}.o .k{font-size:14px;font-weight:600;color:var(--sub);white-space:nowrap}
+.o .rn{flex:1}.o .tx{display:block;margin-top:2px}
+.o.y{background:var(--grb);border-color:var(--gr)}.o.y .k{color:var(--gr)}
+ul{margin:0;padding-left:1.2em}li{margin:5px 0}
+dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}dt{flex:0 0 38%;font-weight:600}dd{margin:0}
+label.b{display:flex;align-items:center;gap:12px}label input{width:24px;height:24px;accent-color:var(--or)}label span{flex:1}
+audio{width:100%;margin:6px 0}
+</style></head><body><main id="a"></main>
+<script>
+// who: 構1 構2 ハ1 ハ2 資1 資2 重1 重2 救   o:[人, 役割, 指示の例]   s:1=セーフティー
+const Q=[
+{t:'0:00',h:'ASR2に出る',off:[],
+ x:['中隊長から「小隊の半分で、受け持ちの地区を見てこい」。通訳が1人つく。','自分が班長。連れて行く3人を選んで、役を振る。'],
+ o:[['救','記録・位置','フォーム、GPS、聞き取りのメモを頼む。空欄は「不明」か「聞けてない」か分かるように書いて。'],
+    ['構1','構造','建物を1周して、大きさ、階数、つぶれ方、すき間を見て。写真も。終わったら俺に報告。'],
+    ['ハ1','ハズマット','ガス、電気、放射線を先に測って。異常があればすぐ止めて。'],
+    ['自分','班長・安全','対象と時間は俺が決める。1か所10分が目安。全員、俺の見える所で動け。'],
+    ['残り','残る人への指示','残りの6人は中隊長の指揮に入って、資器材の準備を続けて。']],
+ r:'「ASR2班、5名で出発。1か所10分程度、終わりしだい順次報告します」',
+ n:['生存者を確認して、12時間未満で出せそうならA、以上ならB。確認はできないが可能性があればC。','機能が1つでも欠けたらASR2には出られない。班長、安全、ハズマット、記録、構造、通訳。'],
+ g:'ASR2 3〜4ページ、FOG救助21〜23ページ'},
+{t:'2:00',h:'サイトへ出発する前',off:[],
+ x:['A-3へ出動。鉄筋コンクリート5階建て、高さ15m。1階がつぶれている。中から声の反応あり、カテゴリーB。','トラック1台。出発まで15分。'],
+ o:[['資1・資2','積み込み','初動で使う物を手前に。指揮卓、警報器、投光器、発電機、検知器、捜索機材。終わったら積んだ物を報告。'],
+    ['ハ1・ハ2','検知器','検知器と検電器の動作確認。現場では部隊の先頭につけ。'],
+    ['構1・構2','建物の情報','フォームから、つぶれ方と入れそうな所を拾って。5分後に全員へ説明して。'],
+    ['重1・重2','エンジン物','発電機と切断機材を試運転。燃料も見て、だめな物は今言って。'],
+    ['救','要救助者・医療','要救助者の情報をまとめて、医療班と顔合わせ。医療資器材の数も聞いといて。']],
+ r:'「第1小隊、任務付与と資器材の積み込み完了。出発できます」',
+ n:['任務は現場に着くまでに渡し終える。着いてから振ると、そこで全員が止まる。'],
+ g:'初動活動2、5、6ページ'},
+{t:'2:40',h:'現場に着いた',off:[],
+ x:['サイトに到着。中隊長は情報提供者と話し始めた。住民が集まってきている。','全員が自分の顔を見ている。'],
+ o:[['ハ1・ハ2','ハズマット','ガスと電気。指揮所の場所から始めて、建物の周りへ。異常の有無を報告して。'],
+    ['構1・構2','建物の確認','建物を1周。クラック、傾き、入れそうな所。危ない所は写真を撮って、指揮卓へ。'],
+    ['資1・資2','指揮卓・資器材','指揮卓を全体が見える所に。次に資器材を降ろして、種類ごとに並べて。'],
+    ['重1','セーフティー','お前は安全だけ見とけ。作業はせんでええ。危ないと思ったら止めて。',1],
+    ['重2','声かけ','建物の周りから声をかけ続けて。反応があった場所を覚えといて。'],
+    ['救','聞き取り','中隊長について、人数、最後に見た場所、持病を書き取って。']],
+ r:'「第1小隊、現着。ハズマットと構造から始めています。結果がそろいしだい報告します」',
+ n:['中隊長の聞き取りが終わるのを待たない。その間、小隊長どうしで部隊を回す。','聞く相手がASR2の時と同じ人かも確かめる。'],
+ g:'初動活動5、9〜12ページ'},
+{t:'2:55',h:'ホットゾーンと警報',off:[],
+ x:['高さ15m。片側は広い道、反対側は道が狭く12mしか離れられない。','中隊長から「ホットゾーンを引け」。'],
+ o:[['構1・構2','距離を測る','高さ15mの1.5倍、22.5m以上で線の位置を出して。狭い側は俺とSEに相談。'],
+    ['ハ1','風向き','風向きを見て、線を広げる必要があるか言って。'],
+    ['資1・資2','線を見えるように','ロープで囲って、入口は1か所。狭い側は左右をふさいで通れんようにして。'],
+    ['重1','セーフティー','入口に立って、出入りする人の名札を管理して。',1],
+    ['重2','警報器','動線を避けた平らな所に置いて。震度の設定はSEに聞く。置いたら鳴らして、全員に聞かせる。'],
+    ['ハ2','住民の規制','住民用の規制線を、ホットゾーンとは別に引いて。'],
+    ['救','避難場所','緊急の集合場所を決めて、全員に指で示して。分からん者がおらんか確認。']],
+ r:'「ホットゾーン設定完了。22.5m、狭い側は左右を封鎖。警報テスト済み、集合場所は指揮卓の後ろ」',
+ n:['退避は、1秒ごとに短く3回を繰り返す。停止は長く3秒。再開は長1回と短1回。','音は、知ってるやろで済まさず、全員で1回聞く。'],
+ g:'初動活動9、12〜14ページ、FOG救助9ページ'},
+{t:'3:15',h:'声をかけて探す',off:[],
+ x:['ハズマット異常なし。これから建物の正面側でライン＆ヘイル。','近くで発電機が回っている。'],
+ o:[['救','声かけ役','声をかけるのはお前1人。かけたら、しばらく黙って待つ。'],
+    ['構1・構2・ハ2','聞く役','等間隔で横1列。聞こえたら声を出さんと、手を上げて方向を指して。'],
+    ['重1','セーフティー','列の後ろから建物の上を見とけ。',1],
+    ['資1','サイレント','発電機を止めて。周りの隊と住民にも、静かにしてもらって。'],
+    ['重2','図に書く','手が上がった場所と方向を図に書いて。'],
+    ['ハ1・資2','次の準備','画像探査と音響の機材を出して、動くか見といて。']],
+ r:'「サイレントタイムに入ります。1分間、全隊、音を止めてください」',
+ n:['反応がなければ、建物との距離を詰めてもう1回。','救助犬を使うなら、隊員の臭いが混ざる前がよい。中隊長に先に確認する。'],
+ g:'初動活動17〜18ページ'},
+{t:'3:40',h:'すき間の奥から声',off:[],
+ x:['1階奥から男性の声。人は入れない20cmほどのすき間がある。','声は1人分だけ。ほかに誰かいるかは分からない。'],
+ o:[['構1・構2','画像探査','すき間から画像で入って。位置、姿勢、周りの空間、途中の障害。見えた物から順に言って。'],
+    ['救','声かけ・容態','声をかけ続けて。名前、年齢、痛い所、ほかに人がおるか。'],
+    ['ハ1','中の空気','差し込む前に、すき間の中のガスと酸素を測って。'],
+    ['重1','セーフティー','すき間の上の梁と壁を見とけ。動いたらすぐ言って。',1],
+    ['資1','図に書く','言われた内容を見取り図に書いて。時刻も入れて。'],
+    ['ハ2・資2・重2','別の入口','裏側を見て、ほかに近づける所がないか探して。10分で戻って。']],
+ r:'「要救助者1名、会話可能。1階奥、約4m。足を挟まれている模様。ほかの要救助者は確認中」',
+ n:['機械の反応だけで決めつけない。声、画像、聞き取りを合わせて判断する。','発見した時点で医療班にも一報。準備を早く始めてもらう。'],
+ g:'初動活動19〜20ページ、FOG医療14ページ'},
+{t:'4:00',h:'どの手技でいくか',off:[],
+ x:['進入口を、厚さ20cm、1.8m四方の鉄筋コンクリートの板がふさいでいる。板は少し傾いている。','中隊長が「方法と時間を出せ」。'],
+ o:[['構1','寸法と重さ','板を測り直して、重さを出して。計算は2人で確かめる。'],
+    ['構2','建物への影響','板が何を支えてるか見て。動かしたら崩れるか、SEにも聞いて。'],
+    ['ハ1','下の地盤','木を組む場所の地面を見て。沈みそうなら言って。'],
+    ['重1','セーフティー','相談中も建物から目を離すな。',1],
+    ['資1・資2・重2','先に集める','クリブ材、シム、エアマット、バールを入口の手前へ。決まる前に始めてええ。'],
+    ['ハ2','測り続ける','ガスの測定を続けて、時刻と数値を指揮卓へ。'],
+    ['救','声かけ','要救助者に、今から何をするか伝えて。容態が変わったらすぐ言って。']],
+ r:'「板は約1.6トン。クリビングで4段上げて進入口にします。準備はできています」',
+ n:['0.2×1.8×1.8×24＝約15.6kN、÷9.8で約1.6トン。','人の力でどかせるのは、形にもよるが1トン程度まで。壊すより、上げる方が要救助者への負担は軽い。'],
+ g:'FOG救助11ページ、ムービング2ページ、クリビング5-1 スライド2'},
+{t:'4:20',h:'クリビングを始める',off:[],
+ x:['板を上げて、隊員が入れる高さにする。','9人とも手が空いている。'],
+ o:[['重1・重2','リフター','片側ずつ、1回にクリブ1段分だけ上げる。声を出してから上げて。'],
+    ['構1・構2','クリバー','シムとの間は2.5cm以内。板の下に手を入れるな。すぐ下がれる姿勢で。'],
+    ['資1・資2','フィーダー','次に使う木を、言われる前に横へ置いて。クリバーの後ろは空けとけ。'],
+    ['ハ1','セーフティー','板の傾きと滑りだけ見とけ。木は触るな。止める権限はお前にある。',1],
+    ['ハ2','交代・測定','ガスを測りながら待機。次にリフターと代わる。'],
+    ['救','声かけ','要救助者に声をかけて、痛みが変わったら止めて。']],
+ r:'「クリビング開始。4段まで上げます。完了見込みは40分後」',
+ n:['左右の高さの差は10cmまで。片方だけ先に上げない。','3段で救助犬、4段で隊員が入れる高さ。','時間は訓練での実績に置き換える。'],
+ g:'クリビング5-1 3、5ページ、スライド13〜14、22、24'},
+{t:'5:30',h:'中の天井にひび',off:[],
+ x:['入口は開いた。入ってすぐの天井に新しいひび。高さ2.4m。','SEは「支えてから進んだ方がいい」。ショアリングをする。'],
+ o:[['構1','計測','高さと床の状態を測って、紙に書いて渡して。口だけで伝えるな。'],
+    ['構2','組立','まずTポストで1本。時間がかかるなら2本柱に替える。'],
+    ['ハ1','セーフティー','天井のひびに印をつけて、広がるか見とけ。',1],
+    ['ハ2','運搬（組立側）','部材を中へ。帰り道をふさがんように置いて。'],
+    ['資1','切断班の指揮','切断班は任せる。場所をすぐ決めて。'],
+    ['資2','レイアウト','寸法の紙を見て、木に線を引いて。'],
+    ['重1','切断','線のとおりに切って、寸法を書いて渡して。'],
+    ['重2','道具','発電機、丸のこ、釘、ネイラーを切らすな。'],
+    ['救','運搬（切断側）','切れた部材を受け渡し場所まで。']],
+ r:'「天井にひび。Tポストで仮に支え、その後2本柱に替えます。切断場所は東側」',
+ n:['自分が組立の指揮に入ると、10人がちょうど埋まる。長引くなら、交代の人を早めに頼む。','くさびは天井が持ち上がるまで締めない。','入口から奥へ、支えながら進む。'],
+ g:'ショアリング6、9〜12ページ'},
+{t:'5:50',h:'部材が来ない',off:[],
+ x:['組立班が中で待っている。切断場所では、釘を探す人、発電機を探す人、寸法を聞き直す人。','まだ1本も切れていない。'],
+ o:[['資1','場所を決める','切断はここ。今決める。加工前、切断、置き場、組立の順に並べて。'],
+    ['重2','電気と道具','発電機、丸のこ、作業台。これがそろうまで他のことはするな。'],
+    ['ハ2・救','木を運ぶ','加工前の木をここへ。終わったら運搬に回って。'],
+    ['資2','掲示板','完成図と必要な部材を板に書いて。切れた物から印をつける。'],
+    ['重1','切る','板に書いてある順に切って。'],
+    ['構1・構2','先に組む','中で待たんと、出てこい。釘を打てる所から、地面で組み始めて。'],
+    ['ハ1','セーフティー','人が出てる間も、ひびを見とけ。',1]],
+ r:'「切断場所を決めて、立て直しました。最初の1本は15分後に入れます」',
+ n:['切断場所が決まらないと、何も始まらない。','組んだら同じ場所で2人目が確認。見るのは釘、すき間、サイズ。'],
+ g:'隊の段取り、ショアリング6〜8ページ'},
+{t:'7:30',h:'壁の向こうに要救助者',off:[],
+ x:['奥に厚さ20cmの壁。画像で見ると、壁のすぐ向こうに要救助者の頭がある。','水は40リットル。'],
+ o:[['構1','鉄筋と印','鉄筋の位置を出して、要救助者から離れた所に切る線を引いて。'],
+    ['構2','裏側の監視','画像で裏側を見続けて。はがれそうなら止めて。'],
+    ['重1','実施','粉と振動を抑えるやり方でいく。1回で深く切ろうとするな。'],
+    ['重2','補助・交代','刃がまっすぐか見て。次はお前が切る。'],
+    ['資1','水と燃料','水の残りを見とけ。半分になったら言って。'],
+    ['資2','予備機','予備をすぐ回せるように。止まったら機械ごと替える。'],
+    ['ハ1','セーフティー','刃の前に人を入れるな。壁と天井も見て。',1],
+    ['ハ2','換気・測定','排気が奥へ行かんように風を作って。COを測り続けて。'],
+    ['救','要救助者を守る','目と口を覆えるか聞いて、切る間ずっと声をかけて。']],
+ r:'「壁の直近に要救助者。クリーンで開けます。水は残り40リットル、追加をお願いします」',
+ n:['早く開けたい時はダーティ、ただし直近に人がいない時だけ。','鉄筋が出たら、切るかどうかは小隊長が決める。'],
+ g:'ブリーチング3、5、28ページ'},
+{t:'8:40',h:'手が止まってきた',off:[],
+ x:['切り始めて1時間以上。重1の腕が上がらない。重2も肩で息をしている。','誰も「代わって」と言わない。貫通まであと少し。'],
+ o:[['構1','実施に入る','重1と代われ。あと少しでも代わる。'],
+    ['ハ2','補助に入る','重2と代われ。刃の向きだけ見とけばええ。'],
+    ['重1・重2','休む','外へ出て、水飲んで座れ。20分は戻ってくるな。'],
+    ['資1','時間を計る','これから交代の時間を読み上げて。言われたら文句なしで代わる。'],
+    ['資2','機械も休ませる','今の機械は整備へ。予備で続ける。'],
+    ['救','体調を見る','2人の顔色と受け答えを見て。おかしければ医療班へ。'],
+    ['ハ1','セーフティー','ガスの測定も引き継ぐ。無理なら言って。人を足す。',1],
+    ['構2','裏側の監視','そのまま続けて。貫通する所が一番危ない。']],
+ r:'「切断の2名を交代させました。疲労が出ています。次の小隊との交代時刻を決めてください」',
+ n:['疲れた人は自分から言わない。時間で代えると決めておく。','水は1時間ごとが目安。','例ではセーフティーに測定を足している。本当は避けたい形。人が足りないと早めに言う。'],
+ g:'ブリーチング2、9、13ページ、FOG医療7、11ページ'},
+{t:'9:30',h:'余震',off:[],
+ x:['警報器が鳴った。中に4人、外に5人。','ほこりが舞って、入口が見えにくい。'],
+ o:[['ハ1','退避の合図','短く3回。全員出るまで鳴らし続けて。',1],
+    ['中の4人','出る','道具は置いて出ろ。間に合わん時は、組んだショアの中へ。'],
+    ['資1','点呼','集合場所で、名札と顔を合わせて数えて。足りない名前を言って。'],
+    ['救','けが人','出てきた者を順に見て。黙ってる者ほどよく見て。'],
+    ['重1','入口を止める','俺が言うまで誰も入れるな。忘れ物でもあかん。'],
+    ['構1・構2','建物の見直し','人数がそろってから、外から見て。ひび、傾き、ショア、クリブ。SEと一緒に。'],
+    ['ハ2','測り直し','ガスと電気、最初からもう1回。']],
+ r:'「余震で全員退避。9名と自分、全員確認。けが人なし。建物を見直してから再開の判断を仰ぎます」',
+ n:['最初に報告するのは人数。建物の話はその後。','余震の前の「安全」は、もう使えない。全部見直す。','再開の合図は長1回と短1回。'],
+ g:'FOG救助9ページ、マネジメント22ページ、ショアリング9ページ'},
+{t:'10:10',h:'1人負傷',off:['重2'],
+ x:['再開の直前、重2ががれきで足首を痛めた。歩けない。','ほかの8人は、再開の準備で動いている。'],
+ o:[['救','手当て','重2を見て。自分で処置できるか、運ぶ必要があるか、2分で教えて。'],
+    ['資2','運ぶのを手伝う','救と一緒に医療処置エリアへ。終わったら戻って。'],
+    ['ハ1','セーフティー','けがした場所を示して、ほかの者を近づけんようにして。',1],
+    ['重1','穴を埋める','重2の分の機械はお前が見て。1人で無理なら作業を減らす。'],
+    ['構1・構2・ハ2','続ける','見直しと測定はそのまま続けて。見に行かんでええ。'],
+    ['資1','記録','時刻、場所、何をしてた時か書いといて。名札も動かして。']],
+ r:'「隊員1名負傷。足首、意識清明、歩行不可。医療処置エリアへ搬送中。小隊は9名で続けられますが、1名ください」',
+ n:['付き添いは2人まで。全員が集まると現場が止まる。','原因が残っていたら、次の人も同じけがをする。'],
+ g:'FOG医療7、11ページ、初動活動14ページ'},
+{t:'11:00',h:'次の小隊へ引き継ぐ',off:['重2'],
+ x:['第2小隊が来た。壁は貫通、もう少し広げれば入れる。','第1小隊は疲れている。早く下がりたい空気。'],
+ o:[['構1・構2','構造どうし','余震の後に変わった所と、支えた場所を現物の前で渡して。'],
+    ['ハ1','セーフティー','危ない所と避難の道を、歩きながら教えて。相手が立つまで離れるな。',1],
+    ['ハ2','ハズマットどうし','最後に測った数値と時刻、測った場所を渡して。'],
+    ['資1・資2','資器材どうし','場所、故障した物、燃料と水の残り。足りない物は紙で。'],
+    ['重1','作業の続き','どこまで切ったか、刃の状態、残りを見せて。'],
+    ['救','要救助者','最後の容態と時刻、話した内容。要救助者にも、人が代わると伝えて。'],
+    ['自分','小隊長どうし','今の方針、次の一手、まだ確かめてないこと。この3つを言う。']],
+ r:'「11時00分、第2小隊へ引き継ぎ完了。第1小隊9名、BoOへ戻ります」',
+ n:['同じ役どうしで、物の前で渡すのが早い。','「見た」「全部」で終わらせない。どこまで見て、どこを見ていないかを言う。','相手に復唱してもらって終わり。'],
+ g:'もらった資料に小隊の引き継ぎ要領は見当たらず。ここは案。隊で決める所',an:1},
+{t:'11:40',h:'休む',off:['重2'],
+ x:['BoOに戻った。次の出番は4時間後。','全員、装備のまま座り込んでいる。'],
+ o:[['ハ1・ハ2','汚れを落とす','入る前に全員、粉じんと汚れを落とさせて。マスクは最後に外す。'],
+    ['資1・重1','機材','刃と燃料だけ先に戻して。30分で切り上げて寝ろ。'],
+    ['救','体調','全員の体温と、けがの有無を見て。重2の様子も聞いてきて。'],
+    ['資2','食事と水','先に水、それから飯。全員が食べたか見て。'],
+    ['構1・構2','先に寝る','先に寝て、2時間後に起きろ。起きたら現場の進み具合を聞いて図を直して。'],
+    ['自分','起こす時刻','全員に起きる時刻と集合場所を言う。俺も寝る。']],
+ r:'「第1小隊9名、BoO着。休憩に入ります。15時10分に集合、進み具合は構造が確認します」',
+ n:['休ませるのも指示。言わないと、まじめな者ほど寝ない。','自分だけ起き続けると、後半の判断が落ちる。'],
+ g:'FOG医療11ページ、初動活動15ページ'},
+{t:'16:00',h:'狭い所へ入る',off:['重2'],
+ x:['日が落ちた。開口部は広がり、人が1人ずつ入れる。奥まで約8m、幅60cm。','これから最初の2人を入れる。'],
+ o:[['救','進入・観察','お前が先。要救助者に着いたら、観察だけに集中して。'],
+    ['構1','進入・無線','後ろから入って、幅、高さ、傾き、曲がり角を測って送って。着いてからの報告もお前。'],
+    ['ハ1','セーフティー','入口で出入りを管理。入った時刻と人数を書いて。合図は短く3回。',1],
+    ['構2','指揮卓','送られてきた数字を図に書いて。復唱して、抜けてたら聞き返して。'],
+    ['ハ2','ガス','入る前に中を測って。入ってからも測り続けて。'],
+    ['資1','資器材','毛布、ネックカラー、担架、除圧の道具を入口に並べて。'],
+    ['資2','交代・救出要員','同じ装備で入口で待て。中で何かあれば、お前が入る。'],
+    ['重1','照明と電気','入口と集合場所を照らして。発電機の燃料を切らすな。']],
+ r:'「2名進入、16時00分。経路約8m。要救助者への到着は10分後の見込み」',
+ n:['夜は、避難の道と集合場所も照らす。','途中で見る所は、すれ違える場所、避難できる場所、道具を置ける場所、ひび。'],
+ g:'CSRM確認表'},
+{t:'16:15',h:'要救助者に着いた',off:['重2'],
+ x:['要救助者は40代くらいの男性、会話できる。右足の上に、10cm角で長さ1mの鉄の塊。','発災から16時間以上、挟まれている。'],
+ o:[['救','観察','意識、呼吸、脈、挟まれ、出血、全身の順。話せるうちに、いつから、痛い所、持病、アレルギー。'],
+    ['構1','無線・計測','聞いたことをすぐ送って。次に鉄の位置と、中の空間の幅、高さ、奥行き。'],
+    ['構2','指揮卓','容態を時刻つきで書いて。体の絵に、挟まれてる場所を書き込んで。'],
+    ['ハ2','医療班とつなぐ','医療班の横について、来た情報をすぐ渡して。聞きたいことを中へ返して。'],
+    ['資1','守る物','ネックカラー、ゴーグル、マスク、毛布を中へ。'],
+    ['資2','除圧の道具','約80kg。スプレッダーとウェッジ、予備もそろえて。'],
+    ['重1','帰り道','担架が通れるか見て、引っかかる所を片付けて。'],
+    ['ハ1','セーフティー','入ってからの時間を5分ごとに読んで。',1]],
+ r:'「要救助者1名、男性、会話可能。右足を約80kgの鉄に挟まれ16時間以上。クラッシュ症候群の疑い。医療班の進入を検討願います」',
+ n:['勝手に持ち上げない。長く挟まれた足は、外した後に急変することがある。','0.1×0.1×1×78＝0.78kN、約80kg。','脈と呼吸の測り方は、資料で15秒と60秒に分かれている。隊でそろえておく。'],
+ g:'要救助者接触後の活動、CSRM確認表、FOG医療20ページ、救助11ページ'},
+{t:'17:00',h:'医療を入れる前',off:['重2'],
+ x:['医師が「中で輸液をしたい」。狭い所には慣れていない。','中隊長から「10項目を詰めて、シミュレーションしろ」。'],
+ o:[['構1','経路と空間','中の幅、高さ、段差を外に再現して。医師の誘導もお前。'],
+    ['救','容態と手順','容態を医師に渡して。誰がどこに座って、いつ入れ替わるか決めて。'],
+    ['資1','医療の道具','使う順に並べて、入れる順を決めて。交換用も。'],
+    ['資2','除圧の手順','外す順と、ウェッジを入れる所をやって見せて。'],
+    ['構2','時間と連絡','進入、輸液、除圧、救出の時間を表にして。中と外の連絡も試して。'],
+    ['ハ2','危険の見直し','ガスとショアを今もう1回見て。昼の数字は使うな。'],
+    ['ハ1','セーフティー','退避の合図を医師に聞かせて。逃げる時に誰が連れて出るか決めて。',1],
+    ['重1','搬送','救急車まで運ぶ道と人を決めて。病院が決まったか聞いて。']],
+ r:'「10項目とシミュレーション完了。進入から救出まで90分の見込み。団長の承認をお願いします」',
+ n:['承認が出るまで入れない。待つ間にもう1回シミュレーション。','入れるかどうかを決めるのは救助側。入らずに済む方法も最後まで考える。'],
+ g:'FOG救助65〜67ページ、医療17ページ'},
+{t:'18:30',h:'除圧して出す',off:['重2'],
+ x:['輸液が進み、医師が「外していい」。','中は医師、救、資2、構1。全員が疲れている。'],
+ o:[['資2','除圧','医師の合図で、ゆっくり上げる。上げながらウェッジを入れて。'],
+    ['救','観察','外した直後から、顔、意識、脈を見続けて。変わったらすぐ言って。'],
+    ['構1','担架','外れたら固定して担架へ。輸液の管に気をつけて。'],
+    ['資1・重1','引き出し','入口側で担架を受けて。声を合わせて、ゆっくり。'],
+    ['構2','時刻','除圧、固定、救出の時刻を記録して、読み上げて。'],
+    ['ハ2','外の準備','救急車と病院に、あと何分か伝えて。AEDは手の届く所に。'],
+    ['ハ1','セーフティー','出てきた人数を数えて。最後の1人が出るまで気を抜くな。',1]],
+ r:'「19時05分、要救助者を救出。意識清明。医療班へ引き継ぎ。隊員全員の脱出を確認」',
+ n:['除圧の瞬間から急ぐ。急変したら、原則は緊急の搬出。','救出で終わりではない。人数、資器材、次の隊への報告までが小隊長の仕事。'],
+ g:'FOG医療20ページ、CSRM確認表'}
+];
+const ROLE=[
+['ASR2',[['班長','対象を決める、時間を切る、報告'],['記録','フォーム、GPS、聞き取り'],['構造','つぶれ方、すき間、写真'],['ハズマット','ガス、電気、放射線'],['通訳','聞くことを具体的に伝えて訳してもらう']]],
+['初動',[['ハズマット','部隊の先頭で測る'],['構造','建物を1周、ひびと傾き'],['資器材','指揮卓、警報器、種類ごとに並べる'],['聞き取り','人数、場所、持病'],['声かけ','反応の場所を覚える'],['セーフティー','見るだけ。作業しない']]],
+['ショアリング 組立班',[['指揮','種類と場所を決める'],['計測','高さ、角度。紙で渡す'],['組立','組む、立てる、くさび'],['セーフティー','ひびと落下を見る'],['運搬','受け渡し場所から中へ']]],
+['ショアリング 切断班',[['指揮','切断場所をすぐ決める'],['レイアウト','寸法を見て線を引く'],['切断','切って寸法を書く'],['道具','電気、刃、釘を切らさない'],['運搬','受け渡し場所まで']]],
+['クリビング',[['リフター','片側ずつ、1段分ずつ上げる'],['クリバー','積む。すき間は2.5cm以内'],['フィーダー','次の木を先に渡す'],['セーフティー','傾きと滑りを見る']]],
+['ブリーチング',[['指揮','削る場所を示す'],['実施','削る、切る'],['補助','機械の向き、支え'],['がれき除去','足元と切り口を空ける'],['水・燃料・整備','予備機と回す'],['セーフティー','刃の前に人を入れない'],['休憩','次に入る人。最初から決める']]],
+['ムービング',[['ムーバー','バールで押す。体をかぶせない'],['ストッパー','向かい側で速さを抑える'],['移動先','地面をならし、置き場を作る'],['セーフティー','全体が見える所に立つ']]],
+['CSRM',[['観察','要救助者だけに集中'],['無線','経路、容態、寸法を送る'],['指揮卓','図と時刻。抜けを聞き返す'],['資器材','使う順に並べる'],['セーフティー','出入り、人数、時間'],['交代要員','同じ装備で入口に待つ'],['医療とのつなぎ','情報を渡し、質問を返す']]]
+];
+const NUM=[['退避','短く3回、1秒ごと。全員出るまで'],['停止','長く3秒'],['再開','長1回、短1回'],['ホットゾーン','高さの1.5倍以上'],['コンクリートの重さ','1㎥で約2.35トン（鉄筋入りは約2.45）'],['鉄の重さ','1㎥で約8トン'],['人の力でどかせる重さ','1トン程度まで'],['大バール1人','約500kg'],['クリブの耐荷重','支える点1か所で約3トン'],['入れる高さ','3段で犬、4段で隊員'],['高さの差','左右10cmまで'],['杉のショア','米まつの0.75倍で見る'],['要補強の傾き','2度（30分の1）以上'],['カテゴリー','12時間未満A、以上B']];
+
+const $=document.getElementById('a'),K='shotai1',ALL=['構1','構2','ハ1','ハ2','資1','資2','重1','重2','救'];
+let S={miss:{},role:{},rec:0};try{Object.assign(S,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+let L=[],i=0,ok=[],res=[],tick=0,rec=null,url='',mic=null,seq=0;
+const go=h=>{clearInterval(tick);$.innerHTML=h;scrollTo(0,0)};
+const on=(id,f)=>{const e=document.getElementById(id);if(e)e.onclick=f};
+const weak=()=>Q.map((q,n)=>n).filter(n=>S.miss[n]);
+function drop(){seq++;if(rec&&rec.state!='inactive'){rec.onstop=null;rec.stop()}rec=null;if(url)URL.revokeObjectURL(url);url=''}
+function micOff(){if(mic)mic.getTracks().forEach(t=>t.stop());mic=null}
+function home(){drop();micOff();const w=weak();
+go(`<h1>小隊長 割り振り訓練</h1><p class="s">24時間、20の場面。誰に何をさせるか、30秒で声に出す。</p>
+<button class="b p" id="all">24時間を通しでやる</button>
+<button class="b" id="wk" ${w.length?'':'disabled'}>詰まった所だけ<small>${w.length?w.length+'場面':'まだありません'}</small></button>
+<button class="b" id="pk">場面を選ぶ</button>
+<button class="b" id="rl">役割と数字を見る</button>
+<label class="b"><input type="checkbox" id="rc" ${S.rec?'checked':''}><span>自分の指示を録音する<small>答えの画面で聞き返せます。保存はしません</small></span></label>
+<p class="s">小隊は自分と9人。構造2、ハズマット2、資器材2、重機2、救命士1。</p>`);
+on('all',()=>start(Q.map((q,n)=>n)));on('wk',()=>start(w));on('pk',pick);on('rl',roles);
+document.getElementById('rc').onchange=e=>{S.rec=e.target.checked?1:0;save()}}
+function pick(){go(`<div class="top"><button id="bk">戻る</button></div><h2>場面を選ぶ</h2>`+Q.map((q,n)=>`<button class="b" data-n="${n}">${q.h}<small>${q.t}${S.miss[n]?'　詰まった所':''}</small></button>`).join(''));
+on('bk',home);$.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>start([+b.dataset.n]))}
+function roles(){go(`<div class="top"><button id="bk">戻る</button></div><h2>役割と数字</h2>`+ROLE.map(r=>`<h3>${r[0]}</h3><dl>${r[1].map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('')}</dl>`).join('')+`<h3>数字と合図</h3><dl>${NUM.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('')}</dl>`);on('bk',home)}
+function start(l){L=l;i=0;res=[];ask()}
+const head=q=>`<div class="top"><button id="bk">やめる</button><span>${i+1} / ${L.length}</span></div><div class="clk">${q.t}</div><h2>${q.h}</h2>`;
+const tags=q=>`<div class="tags">${ALL.map(a=>`<span class="tg${q.off.includes(a)?' off':''}">${a}</span>`).join('')}</div>`;
+function ask(){drop();const q=Q[L[i]];
+go(head(q)+q.x.map(x=>`<p>${x}</p>`).join('')+tags(q)+`<div class="bar"><div><button class="b p" id="st">30秒で指示を出す</button></div></div>`);
+on('bk',home);on('st',talk)}
+async function talk(){const q=Q[L[i]],my=++seq;let n=30,note='';
+document.getElementById('st').disabled=true;
+if(S.rec){try{if(!mic||!mic.active)mic=await navigator.mediaDevices.getUserMedia({audio:true});if(my!=seq){micOff();return}
+const ch=[];rec=new MediaRecorder(mic);rec.ondataavailable=e=>ch.push(e.data);const R=rec;R.onstop=()=>{url=URL.createObjectURL(new Blob(ch,{type:R.mimeType}));const s=document.getElementById('au');if(s)s.innerHTML=`<h3>自分の指示</h3><audio controls src="${url}"></audio>`};rec.start();note='録音中'}catch(e){if(my!=seq)return;rec=null;note='マイクが使えないので、録音なしで進めます'}}
+go(head(q)+q.x.map(x=>`<p>${x}</p>`).join('')+tags(q)+`<div class="tm" id="tm">30</div><p class="s c" id="nt">${note}</p><div id="hp"></div>
+<div class="bar"><div><button class="b n" id="hi">ヒント</button><button class="b p" id="en">言い終わった</button></div></div>`);
+const tm=document.getElementById('tm'),t0=Date.now();
+tick=setInterval(()=>{n=30-Math.floor((Date.now()-t0)/1000);if(n<=0){clearInterval(tick);tm.textContent='0';document.getElementById('nt').textContent='30秒。途中でも、言い切ってから答えへ'}else tm.textContent=n},200);
+on('bk',home);on('en',ans);
+on('hi',()=>{document.getElementById('hp').innerHTML=`<h3>要る役割</h3><p>${q.o.map(o=>o[1]).join('、')}</p>`;document.getElementById('hi').disabled=true;document.getElementById('hp').scrollIntoView({block:'center'})})}
+function ans(){const q=Q[L[i]];ok=q.o.map(()=>0);
+go(head(q)+`<div id="au"></div><p class="s">言えた役割を押してください。割り振りは一例です。</p>`+q.o.map((o,n)=>`<button class="o" data-o="${n}" aria-pressed="false"><span class="r"><span class="w">${o[0]}</span><span class="rn">${o[1]}</span><span class="k">まだ</span></span><span class="tx">${o[2]}</span></button>`).join('')+
+`<h3>中隊長への報告の例</h3><p>${q.r}</p><h3>詰まりやすい所</h3><ul>${q.n.map(x=>`<li>${x}</li>`).join('')}</ul><h3>${q.an?'資料について':'元の資料'}</h3><p class="s">${q.g}</p>
+<div class="bar"><div><button class="b n" id="re">もう1回</button><button class="b p" id="nx">${i+1<L.length?'次の場面':'終わる'}</button></div></div>`);
+if(rec&&rec.state!='inactive')rec.stop();
+$.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{const n=+b.dataset.o;ok[n]^=1;b.classList.toggle('y',!!ok[n]);b.setAttribute('aria-pressed',!!ok[n]);b.querySelector('.k').textContent=ok[n]?'言えた':'まだ'});
+on('bk',home);on('re',ask);on('nx',()=>{const k=L[i],m=q.o.filter((o,n)=>!ok[n]).map(o=>o[1]);
+if(m.length)S.miss[k]=m;else delete S.miss[k];save();res.push([k,m,q.o.length]);i++;i<L.length?ask():end()})}
+function end(){drop();micOff();const a=res.reduce((s,r)=>s+r[2],0),b=res.reduce((s,r)=>s+r[1].length,0),sf=res.filter(r=>r[1].some(x=>Q[r[0]].o.some(o=>o[1]==x&&o[3]))).length,ms=res.filter(r=>r[1].length);
+go(`<h1>${a}の役割のうち、${a-b}言えた</h1>${sf?`<p>セーフティーの抜けが${sf}場面。最初に置く癖をつける。</p>`:''}${ms.length?`<h3>抜けた役割</h3><dl>${ms.map(r=>`<div><dt>${Q[r[0]].h}</dt><dd>${r[1].join('、')}</dd></div>`).join('')}</dl>`:'<p>抜けなし。</p>'}
+<div class="bar"><div>${ms.length?'<button class="b p" id="ag">抜けた場面をもう1回</button>':''}<button class="b ${ms.length?'n':'p'}" id="hm">最初へ</button></div></div>`);
+on('hm',home);on('ag',()=>start(ms.map(r=>r[0])))}
+home();
+</script></body></html>
